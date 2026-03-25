@@ -1,0 +1,1 @@
+{"metrics": {"mae": 2.322, "rmse": 2.69, "r2": -1.293}, "feature_importance": {"food_index": 0.518, "energy_index": 0.214, "food_lag_1": 0.071, "food_lag_3": 0.069, "energy_lag_1": 0.093, "energy_lag_3": 0.035}}
